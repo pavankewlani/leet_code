@@ -39,6 +39,6 @@ public:
             bought_copies += take * 2;
             ans = max(ans, bought_copies + rem / min_price);
         }
-        return ans;
+        return (int)ans;
     }
 };
