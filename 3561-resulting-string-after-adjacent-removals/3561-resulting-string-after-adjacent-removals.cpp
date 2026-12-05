@@ -1,17 +1,18 @@
 class Solution {
 public:
     string resultingString(string s) {
-        string ans;
+        int k = 0;
         for (char c : s) {
-            if (!ans.empty()) {
-                int diff = abs(ans.back() - c);
-                if (diff == 1 || diff == 25) {
-                    ans.pop_back();
+            if (k > 0) {
+                int d = abs(s[k - 1] - c);
+                if (d == 1 || d == 25) {
+                    --k;
                     continue;
                 }
             }
-            ans.push_back(c);
+            s[k++] = c;
         }
-        return ans;
+        s.resize(k);
+        return s;
     }
 };
