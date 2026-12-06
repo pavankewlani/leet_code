@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0045-jump-game-ii](https://github.com/pavankewlani/leet_code/tree/master/0045-jump-game-ii) |
 | [0066-plus-one](https://github.com/pavankewlani/leet_code/tree/master/0066-plus-one) |
 | [0074-search-a-2d-matrix](https://github.com/pavankewlani/leet_code/tree/master/0074-search-a-2d-matrix) |
+| [0075-sort-colors](https://github.com/pavankewlani/leet_code/tree/master/0075-sort-colors) |
 | [0084-largest-rectangle-in-histogram](https://github.com/pavankewlani/leet_code/tree/master/0084-largest-rectangle-in-histogram) |
 | [0088-merge-sorted-array](https://github.com/pavankewlani/leet_code/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/pavankewlani/leet_code/tree/master/0169-majority-element) |
@@ -130,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0031-next-permutation](https://github.com/pavankewlani/leet_code/tree/master/0031-next-permutation) |
 | [0042-trapping-rain-water](https://github.com/pavankewlani/leet_code/tree/master/0042-trapping-rain-water) |
 | [0061-rotate-list](https://github.com/pavankewlani/leet_code/tree/master/0061-rotate-list) |
+| [0075-sort-colors](https://github.com/pavankewlani/leet_code/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/pavankewlani/leet_code/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/pavankewlani/leet_code/tree/master/0125-valid-palindrome) |
 | [3884-first-matching-character-from-both-ends](https://github.com/pavankewlani/leet_code/tree/master/3884-first-matching-character-from-both-ends) |
@@ -139,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/pavankewlani/leet_code/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/pavankewlani/leet_code/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/pavankewlani/leet_code/tree/master/0018-4sum) |
+| [0075-sort-colors](https://github.com/pavankewlani/leet_code/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/pavankewlani/leet_code/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/pavankewlani/leet_code/tree/master/0169-majority-element) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/pavankewlani/leet_code/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
@@ -436,4 +439,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/pavankewlani/leet_code/tree/master/2097-valid-arrangement-of-pairs) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/pavankewlani/leet_code/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/pavankewlani/leet_code/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
