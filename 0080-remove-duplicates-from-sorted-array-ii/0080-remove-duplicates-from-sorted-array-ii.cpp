@@ -1,18 +1,17 @@
 class Solution {
 public:
     int removeDuplicates(vector<int>& nums) {
-        int n = static_cast<int>(nums.size());
-        if (n <= 2) return n;
-
-        int k = 2;
-        for (int i = 2; i < n; ++i) {
-            if (nums[i] != nums[k - 2]) {
-                if (i != k) {
-                    nums[k] = nums[i];
+        int index = 0, len = nums.size(), i = 0;
+        while (i < len){
+            nums[index++] = nums[i++];
+            if(i < len && nums[i] == nums[i-1]){
+                nums[index] = nums[i++];
+                while(i < len && nums[i] == nums[index]){
+                    i++;
                 }
-                ++k;
+                index++;
             }
         }
-        return k;
+        return index;
     }
 };
