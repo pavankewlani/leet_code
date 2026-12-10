@@ -1,6 +1,8 @@
 class Solution(object):
     def arrayChange(self, nums, operations):
-        pos = {val: i for i, val in enumerate(nums)}
+        pos = [0] * 1000001
+        for i, val in enumerate(nums):
+            pos[val] = i
         for old_val, new_val in operations:
             idx = pos[old_val]
             nums[idx] = new_val
