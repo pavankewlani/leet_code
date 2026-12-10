@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1357-apply-discount-every-n-orders](https://github.com/pavankewlani/leet_code/tree/master/1357-apply-discount-every-n-orders) |
 | [2097-valid-arrangement-of-pairs](https://github.com/pavankewlani/leet_code/tree/master/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/pavankewlani/leet_code/tree/master/2256-minimum-average-difference) |
+| [2295-replace-elements-in-an-array](https://github.com/pavankewlani/leet_code/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/pavankewlani/leet_code/tree/master/2301-match-substring-after-replacement) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/pavankewlani/leet_code/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/pavankewlani/leet_code/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
@@ -60,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0496-next-greater-element-i](https://github.com/pavankewlani/leet_code/tree/master/0496-next-greater-element-i) |
 | [1202-smallest-string-with-swaps](https://github.com/pavankewlani/leet_code/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/pavankewlani/leet_code/tree/master/1357-apply-discount-every-n-orders) |
+| [2295-replace-elements-in-an-array](https://github.com/pavankewlani/leet_code/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/pavankewlani/leet_code/tree/master/2301-match-substring-after-replacement) |
 | [3934-smallest-unique-subarray](https://github.com/pavankewlani/leet_code/tree/master/3934-smallest-unique-subarray) |
 ## Linked List
@@ -323,6 +325,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0043-multiply-strings](https://github.com/pavankewlani/leet_code/tree/master/0043-multiply-strings) |
 | [0946-validate-stack-sequences](https://github.com/pavankewlani/leet_code/tree/master/0946-validate-stack-sequences) |
+| [2295-replace-elements-in-an-array](https://github.com/pavankewlani/leet_code/tree/master/2295-replace-elements-in-an-array) |
 | [3360-stone-removal-game](https://github.com/pavankewlani/leet_code/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/pavankewlani/leet_code/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Memoization
