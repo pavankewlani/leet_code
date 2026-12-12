@@ -58,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0030-substring-with-concatenation-of-all-words](https://github.com/pavankewlani/leet_code/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0036-valid-sudoku](https://github.com/pavankewlani/leet_code/tree/master/0036-valid-sudoku) |
 | [0041-first-missing-positive](https://github.com/pavankewlani/leet_code/tree/master/0041-first-missing-positive) |
+| [0141-linked-list-cycle](https://github.com/pavankewlani/leet_code/tree/master/0141-linked-list-cycle) |
 | [0169-majority-element](https://github.com/pavankewlani/leet_code/tree/master/0169-majority-element) |
 | [0496-next-greater-element-i](https://github.com/pavankewlani/leet_code/tree/master/0496-next-greater-element-i) |
 | [1202-smallest-string-with-swaps](https://github.com/pavankewlani/leet_code/tree/master/1202-smallest-string-with-swaps) |
@@ -78,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/pavankewlani/leet_code/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/pavankewlani/leet_code/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0086-partition-list](https://github.com/pavankewlani/leet_code/tree/master/0086-partition-list) |
+| [0141-linked-list-cycle](https://github.com/pavankewlani/leet_code/tree/master/0141-linked-list-cycle) |
 ## Math
 |  |
 | ------- |
@@ -147,6 +149,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0086-partition-list](https://github.com/pavankewlani/leet_code/tree/master/0086-partition-list) |
 | [0088-merge-sorted-array](https://github.com/pavankewlani/leet_code/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/pavankewlani/leet_code/tree/master/0125-valid-palindrome) |
+| [0141-linked-list-cycle](https://github.com/pavankewlani/leet_code/tree/master/0141-linked-list-cycle) |
 | [3884-first-matching-character-from-both-ends](https://github.com/pavankewlani/leet_code/tree/master/3884-first-matching-character-from-both-ends) |
 | [3983-subsequence-after-one-replacement](https://github.com/pavankewlani/leet_code/tree/master/3983-subsequence-after-one-replacement) |
 ## Sorting
@@ -471,4 +474,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/pavankewlani/leet_code/tree/master/0075-sort-colors) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0141-linked-list-cycle](https://github.com/pavankewlani/leet_code/tree/master/0141-linked-list-cycle) |
 <!---LeetCode Topics End-->
