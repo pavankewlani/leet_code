@@ -1,8 +1,3 @@
-# Definition for singly-linked list.
-# class ListNode(object):
-#     def __init__(self, val=0, next=None):
-#         self.val = val
-#         self.next = next
 class Solution(object):
     def deleteDuplicates(self, head):
         """
@@ -16,6 +11,7 @@ class Solution(object):
         while curr is not None:
             if curr.next is not None and curr.val == curr.next.val:
                 dup_val = curr.val
+                curr = curr.next.next
                 while curr is not None and curr.val == dup_val:
                     curr = curr.next
                 prev.next = curr
@@ -24,4 +20,3 @@ class Solution(object):
                 curr = curr.next
 
         return temp.next
-        
