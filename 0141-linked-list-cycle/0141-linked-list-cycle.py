@@ -9,10 +9,13 @@ class Solution(object):
         :type head: ListNode
         :rtype: bool
         """
-        slow = fast = head
+        if not head:
+            return False
+        slow = head
+        fast = head.next
         while fast and fast.next:
+            if slow is fast:
+                return True
             slow = slow.next
             fast = fast.next.next
-            if slow == fast:
-                return True
         return False
