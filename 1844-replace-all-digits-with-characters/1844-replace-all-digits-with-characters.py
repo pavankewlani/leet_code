@@ -5,9 +5,6 @@ class Solution(object):
         :rtype: str
         """
         chars = list(s)
-        for i in range(len(chars)-1):
-            if((ord(chars[i])>=97 and ord(chars[i])<=122 )and chars[i+1].isdigit()):
-                rnum=ord(chars[i])+ int(chars[i+1])
-                chars[i+1]=chr(rnum)
-        s = "".join(chars)
-        return s
+        for i in range(1, len(chars), 2):
+            chars[i] = chr(ord(chars[i - 1]) + int(chars[i]))
+        return "".join(chars)
