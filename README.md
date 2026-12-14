@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1202-smallest-string-with-swaps](https://github.com/pavankewlani/leet_code/tree/master/1202-smallest-string-with-swaps) |
 | [1352-product-of-the-last-k-numbers](https://github.com/pavankewlani/leet_code/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/pavankewlani/leet_code/tree/master/1357-apply-discount-every-n-orders) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/pavankewlani/leet_code/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2097-valid-arrangement-of-pairs](https://github.com/pavankewlani/leet_code/tree/master/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/pavankewlani/leet_code/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/pavankewlani/leet_code/tree/master/2295-replace-elements-in-an-array) |
@@ -233,6 +234,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0095-unique-binary-search-trees-ii](https://github.com/pavankewlani/leet_code/tree/master/0095-unique-binary-search-trees-ii) |
 | [0678-valid-parenthesis-string](https://github.com/pavankewlani/leet_code/tree/master/0678-valid-parenthesis-string) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/pavankewlani/leet_code/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/pavankewlani/leet_code/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/pavankewlani/leet_code/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Manacher
 |  |
@@ -330,6 +332,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0036-valid-sudoku](https://github.com/pavankewlani/leet_code/tree/master/0036-valid-sudoku) |
 | [0074-search-a-2d-matrix](https://github.com/pavankewlani/leet_code/tree/master/0074-search-a-2d-matrix) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/pavankewlani/leet_code/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/pavankewlani/leet_code/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Newton's Method
 |  |
 | ------- |
