@@ -9,23 +9,23 @@ class Solution(object):
         ans = []
 
         for r in range(rows):
+            row = land[r]
+            prev_row = land[r - 1] if r > 0 else None
             for c in range(cols):
-                if land[r][c] == 1:
-                    r1, c1 = r, c
+                if row[c] == 1:
+                    if prev_row is not None and prev_row[c] == 1:
+                        continue
+                    if c > 0 and row[c - 1] == 1:
+                        continue
 
-                    r2 = r1
-                    while r2 + 1 < rows and land[r2 + 1][c1] == 1:
+                    r2 = r
+                    while r2 + 1 < rows and land[r2 + 1][c] == 1:
                         r2 += 1
 
-                    c2 = c1
-                    while c2 + 1 < cols and land[r1][c2 + 1] == 1:
+                    c2 = c
+                    while c2 + 1 < cols and row[c2 + 1] == 1:
                         c2 += 1
 
-                    for i in range(r1, r2 + 1):
-                        for j in range(c1, c2 + 1):
-                            land[i][j] = 0
-
-                    ans.append([r1, c1, r2, c2])
+                    ans.append([r, c, r2, c2])
 
         return ans
-        
