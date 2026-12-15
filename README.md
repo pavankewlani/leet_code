@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1202-smallest-string-with-swaps](https://github.com/pavankewlani/leet_code/tree/master/1202-smallest-string-with-swaps) |
 | [1352-product-of-the-last-k-numbers](https://github.com/pavankewlani/leet_code/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/pavankewlani/leet_code/tree/master/1357-apply-discount-every-n-orders) |
+| [1992-find-all-groups-of-farmland](https://github.com/pavankewlani/leet_code/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/pavankewlani/leet_code/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2097-valid-arrangement-of-pairs](https://github.com/pavankewlani/leet_code/tree/master/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/pavankewlani/leet_code/tree/master/2256-minimum-average-difference) |
@@ -332,6 +333,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0036-valid-sudoku](https://github.com/pavankewlani/leet_code/tree/master/0036-valid-sudoku) |
 | [0074-search-a-2d-matrix](https://github.com/pavankewlani/leet_code/tree/master/0074-search-a-2d-matrix) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/pavankewlani/leet_code/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
+| [1992-find-all-groups-of-farmland](https://github.com/pavankewlani/leet_code/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/pavankewlani/leet_code/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Newton's Method
 |  |
@@ -378,6 +380,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0094-binary-tree-inorder-traversal](https://github.com/pavankewlani/leet_code/tree/master/0094-binary-tree-inorder-traversal) |
 | [1202-smallest-string-with-swaps](https://github.com/pavankewlani/leet_code/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/pavankewlani/leet_code/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1992-find-all-groups-of-farmland](https://github.com/pavankewlani/leet_code/tree/master/1992-find-all-groups-of-farmland) |
 | [2097-valid-arrangement-of-pairs](https://github.com/pavankewlani/leet_code/tree/master/2097-valid-arrangement-of-pairs) |
 ## Binary Tree
 |  |
@@ -450,6 +453,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/pavankewlani/leet_code/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/pavankewlani/leet_code/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1992-find-all-groups-of-farmland](https://github.com/pavankewlani/leet_code/tree/master/1992-find-all-groups-of-farmland) |
 ## Topological Sort
 |  |
 | ------- |
