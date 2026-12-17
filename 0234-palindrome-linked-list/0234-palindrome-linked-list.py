@@ -9,26 +9,17 @@ class Solution(object):
         :type head: Optional[ListNode]
         :rtype: bool
         """
-        if not head or not head.next:
-            return True
-        slow = fast = head
-        while fast and fast.next:
-            slow = slow.next
-            fast = fast.next.next
-        if fast:
-            slow = slow.next
+        cur = head
         prev = None
-        curr = slow
-        while curr:
-            nxt = curr.next
-            curr.next = prev
-            prev = curr
-            curr = nxt
-        first = head
-        second = prev
-        while second:
-            if first.val != second.val:
+        while cur:
+            cur.prev = prev
+            prev = cur
+            cur = cur.next
+        left = prev
+        right = head
+        while left and right:
+            if left.val != right.val:
                 return False
-            first = first.next
-            second = second.next
-        return True   
+            left = left.prev
+            right = right.next
+        return True
