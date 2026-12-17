@@ -4,37 +4,43 @@ class Solution(object):
         :type nums: List[int]
         :rtype: int
         """
-        total = len(nums)
-        if total <= 2:
-            return total
-        left = [1] * total
-        right = [1] * total
-        left[1] = 2
-        right[total - 2] = 2
-        for index in range(2, total):
-            if nums[index] - nums[index - 1] == nums[index - 1] - nums[index - 2]:
-                left[index] = left[index - 1] + 1
+        n = len(nums)
+        if n <= 3:
+            return n
+
+        L = [1] * n
+        L[1] = 2
+        for i in range(2, n):
+            if nums[i] - nums[i - 1] == nums[i - 1] - nums[i - 2]:
+                L[i] = L[i - 1] + 1
             else:
-                left[index] = 2
-        for index in range(total - 3, -1, -1):
-            if nums[index + 1] - nums[index] == nums[index + 2] - nums[index + 1]:
-                right[index] = right[index + 1] + 1
+                L[i] = 2
+
+        R = [1] * n
+        R[n - 2] = 2
+        for i in range(n - 3, -1, -1):
+            if nums[i + 1] - nums[i] == nums[i + 2] - nums[i + 1]:
+                R[i] = R[i + 1] + 1
             else:
-                right[index] = 2
-        result = 2
-        for index in range(total):
-            result = max(result, min(total, left[index] + 1))
-            result = max(result, min(total, right[index] + 1))
-        for index in range(1, total - 1):
-            span = nums[index + 1] - nums[index - 1]
-            if span % 2 != 0:
-                continue
-            step = span // 2
-            left_part = 2
-            if index >= 2 and nums[index - 1] - nums[index - 2] == step:
-                left_part = left[index - 1] + 1
-            right_part = 1
-            if index + 2 < total and nums[index + 2] - nums[index + 1] == step:
-                right_part = right[index + 1]
-            result = max(result, left_part + right_part)
-        return result
+                R[i] = 2
+
+        # Replacing index 0 or index n - 1 extends the adjacent run by 1
+        ans = max(max(L), R[1] + 1, L[n - 2] + 1)
+
+        for i in range(1, n - 1):
+            # Option 1: Extend only the left run or only the right run
+            if L[i - 1] + 1 > ans:
+                ans = L[i - 1] + 1
+            if R[i + 1] + 1 > ans:
+                ans = R[i + 1] + 1
+
+            # Option 2: Bridge left and right sides through a new value at index i
+            diff_span = nums[i + 1] - nums[i - 1]
+            if diff_span % 2 == 0:
+                d = diff_span // 2
+                left_len = L[i - 1] if (i >= 2 and nums[i - 1] - nums[i - 2] == d) else 1
+                right_len = R[i + 1] if (i + 2 < n and nums[i + 2] - nums[i + 1] == d) else 1
+                if left_len + 1 + right_len > ans:
+                    ans = left_len + 1 + right_len
+
+        return ans
