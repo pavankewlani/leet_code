@@ -7,27 +7,21 @@ class Solution(object):
         :rtype: int
         """
         n = len(nums)
-        pref_nums = [0] * (n + 1)
-        pref_cost = [0] * (n + 1)
-
-        for index in range(n):
-            pref_nums[index + 1] = pref_nums[index] + nums[index]
-            pref_cost[index + 1] = pref_cost[index] + cost[index]
-
-        total_cost = pref_cost[n]
-        dp = [0] * (n + 1)
-
-        for start in range(n - 1, -1, -1):
-            remaining_cost = total_cost - pref_cost[start]
-            extra_k_cost = k * remaining_cost
-            best = float("inf")
-
-            for end in range(start, n):
-                sub_cost = pref_cost[end + 1] - pref_cost[start]
-                current = pref_nums[end + 1] * sub_cost + extra_k_cost + dp[end + 1]
-                if current < best:
-                    best = current
-
-            dp[start] = best
-
-        return dp[0]
+        N = [0] * (n + 1)
+        C = [0] * (n + 1)
+        for i in range(n):
+            N[i + 1] = N[i] + nums[i]
+            C[i + 1] = C[i] + cost[i]
+        INF = float('inf')
+        dp = [INF] * (n + 1)
+        dp[0] = 0
+        for i in range(1, n + 1):
+            best = INF
+            ni = N[i]
+            ci = C[i]
+            for j in range(i):
+                v = dp[j] + ni * (ci - C[j]) + k * (C[n] - C[j])
+                if v < best:
+                    best = v
+            dp[i] = best
+        return dp[n]
