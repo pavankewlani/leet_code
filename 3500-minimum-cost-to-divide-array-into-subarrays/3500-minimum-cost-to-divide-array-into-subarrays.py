@@ -31,4 +31,3 @@ class Solution(object):
             dp[start] = best
 
         return dp[0]
-        
