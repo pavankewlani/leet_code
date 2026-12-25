@@ -534,4 +534,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/pavankewlani/leet_code/tree/master/0319-bulb-switcher) |
+## Database
+|  |
+| ------- |
+| [0175-combine-two-tables](https://github.com/pavankewlani/leet_code/tree/master/0175-combine-two-tables) |
 <!---LeetCode Topics End-->
