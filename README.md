@@ -91,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0086-partition-list](https://github.com/pavankewlani/leet_code/tree/master/0086-partition-list) |
 | [0141-linked-list-cycle](https://github.com/pavankewlani/leet_code/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/pavankewlani/leet_code/tree/master/0142-linked-list-cycle-ii) |
+| [0143-reorder-list](https://github.com/pavankewlani/leet_code/tree/master/0143-reorder-list) |
 | [0234-palindrome-linked-list](https://github.com/pavankewlani/leet_code/tree/master/0234-palindrome-linked-list) |
 ## Math
 |  |
@@ -124,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0024-swap-nodes-in-pairs](https://github.com/pavankewlani/leet_code/tree/master/0024-swap-nodes-in-pairs) |
 | [0025-reverse-nodes-in-k-group](https://github.com/pavankewlani/leet_code/tree/master/0025-reverse-nodes-in-k-group) |
 | [0050-powx-n](https://github.com/pavankewlani/leet_code/tree/master/0050-powx-n) |
+| [0143-reorder-list](https://github.com/pavankewlani/leet_code/tree/master/0143-reorder-list) |
 | [0234-palindrome-linked-list](https://github.com/pavankewlani/leet_code/tree/master/0234-palindrome-linked-list) |
 ## Binary Search
 |  |
@@ -166,6 +168,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/pavankewlani/leet_code/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/pavankewlani/leet_code/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/pavankewlani/leet_code/tree/master/0142-linked-list-cycle-ii) |
+| [0143-reorder-list](https://github.com/pavankewlani/leet_code/tree/master/0143-reorder-list) |
 | [0234-palindrome-linked-list](https://github.com/pavankewlani/leet_code/tree/master/0234-palindrome-linked-list) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/pavankewlani/leet_code/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3884-first-matching-character-from-both-ends](https://github.com/pavankewlani/leet_code/tree/master/3884-first-matching-character-from-both-ends) |
@@ -279,6 +282,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/pavankewlani/leet_code/tree/master/0042-trapping-rain-water) |
 | [0084-largest-rectangle-in-histogram](https://github.com/pavankewlani/leet_code/tree/master/0084-largest-rectangle-in-histogram) |
 | [0094-binary-tree-inorder-traversal](https://github.com/pavankewlani/leet_code/tree/master/0094-binary-tree-inorder-traversal) |
+| [0143-reorder-list](https://github.com/pavankewlani/leet_code/tree/master/0143-reorder-list) |
 | [0234-palindrome-linked-list](https://github.com/pavankewlani/leet_code/tree/master/0234-palindrome-linked-list) |
 | [0496-next-greater-element-i](https://github.com/pavankewlani/leet_code/tree/master/0496-next-greater-element-i) |
 | [0678-valid-parenthesis-string](https://github.com/pavankewlani/leet_code/tree/master/0678-valid-parenthesis-string) |
