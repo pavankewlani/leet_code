@@ -142,6 +142,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/pavankewlani/leet_code/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/pavankewlani/leet_code/tree/master/0069-sqrtx) |
 | [0074-search-a-2d-matrix](https://github.com/pavankewlani/leet_code/tree/master/0074-search-a-2d-matrix) |
+| [0278-first-bad-version](https://github.com/pavankewlani/leet_code/tree/master/0278-first-bad-version) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/pavankewlani/leet_code/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [1201-ugly-number-iii](https://github.com/pavankewlani/leet_code/tree/master/1201-ugly-number-iii) |
 | [3934-smallest-unique-subarray](https://github.com/pavankewlani/leet_code/tree/master/3934-smallest-unique-subarray) |
@@ -553,4 +554,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0175-combine-two-tables](https://github.com/pavankewlani/leet_code/tree/master/0175-combine-two-tables) |
 | [0176-second-highest-salary](https://github.com/pavankewlani/leet_code/tree/master/0176-second-highest-salary) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/pavankewlani/leet_code/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
